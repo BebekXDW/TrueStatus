@@ -1,7 +1,8 @@
 /*
- * Vencord, a Discord client mod
+ * TrueStatus, a Vencord plugin
  * Copyright (c) 2026 BebekXDW
- * SPDX-License-Identifier: GPL-3.0-or-later
+ * SPDX-License-Identifier: LicenseRef-TrueStatus
+ * See the LICENSE file for the full terms
  */
 
 import definePlugin from "@utils/types";
